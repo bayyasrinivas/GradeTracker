@@ -1,0 +1,16 @@
+==================================================
+Date & Time: 2025-10-23 00:36:55
+Student Name: srinivas
+Number of Subjects: 4
+
+Subject-wise Marks:
+  Subject 1: 98.00
+  Subject 2: 95.00
+  Subject 3: 96.00
+  Subject 4: 98.00
+
+Total Marks: 387.00 / 400.00
+Percentage: 96.75%
+Letter Grade: A+
+==================================================
+
